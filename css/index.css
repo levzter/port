@@ -1,0 +1,562 @@
+* {
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+    font-style: normal;
+}
+
+header {
+    position: relative; /* Make sure header does not interfere */
+}
+
+.hero { /* Added this class for clarity */
+    position: relative;
+    height: 100vh; /* Ensure it takes the full viewport height */
+    overflow: hidden; /* Prevents scrollbars if content overflows */
+}
+
+
+.navbar-brand{
+    width: 80px;
+    margin: 0;
+    padding: 5px;
+    padding-bottom: 2px;
+}
+
+.navlinks {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: aliceblue;
+    font-family: "Source Code Pro", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.navcon {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-link {
+    color: aliceblue;
+}
+
+.nav-link:hover {
+    color: rgba(240, 248, 255, 0.877);
+}
+
+.navlinks {
+    color: aliceblue;
+}
+
+.nav-item:hover {
+    color: rgba(255, 255, 255, 0.767);
+    border-bottom: solid white;
+}
+
+.main {
+    position: relative; /* Ensure that child elements like .background-clip are positioned correctly */
+    background-color: rgba(0, 0, 0, 0.87);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    box-sizing: border-box; /* Ensure padding does not affect the height calculation */
+}
+
+footer {
+    background-color: aliceblue;
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+footer p {
+    width: 100%;
+    text-align: center;
+}
+
+.socials {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 18px;
+}
+
+.socials img {
+    width: 30px;
+}
+
+.facecard {
+    width: 50%;
+    background-image: url(../assets/FINALSS.png);
+    background-size: cover;
+    border-radius: 100%;
+    width: 500px;
+    height: 500px;
+    border: solid 0px rgb(0, 0, 0);
+}
+
+.pol {
+    font-size: 180%;
+}
+
+.intro {
+    width: 40%;
+}
+
+.intro p {
+    width: 60%;
+    color: white;
+    font-size: 150%;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.background-clip {
+    width: fit-content;
+    height: auto;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+.spec-button {
+    border: 1px solid aqua;
+    background: transparent;
+    font-size: 120%;
+    color: aqua;
+    border-radius: 40px;
+    padding: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+    font-style: normal;
+    transition: .5s ease-in-out;
+}
+
+.gen-button {
+    border: 1px solid white;
+    background: transparent;
+    font-size: 120%;
+    color: aliceblue;
+    border-radius: 40px;
+    padding: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+    font-style: normal;
+    transition: .5s ease-in-out;
+}
+
+.specbut {
+    color: aqua;
+}
+
+.buttons {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+}
+
+.aboutme {
+    background-color: rgba(0, 0, 0, 0.966);
+    color: aliceblue;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutme p {
+    padding: 40px;
+    width: 50%;
+    text-align: justify;
+
+}
+
+.texstacks {
+    background-color: rgba(0, 0, 0, 0.966);    
+    color: aliceblue;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projects {
+    background-color: rgba(0, 0, 0, 0.966);
+    color: aliceblue;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.prog {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.progslide {
+    display: inline-block;
+    animation: scroll 20s infinite linear;
+}
+
+
+.prog img {
+    width: 100px;
+    margin: 0px 30px;
+}
+
+.butgroup {
+    display: flex;
+    gap: 40px;
+    padding: 50px;
+}
+
+.projcont {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    padding: 2% 5% 5% 5%;
+}
+
+.proj1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    width: 30%;
+    height: 300px;
+    background-image: url(../assets/BPBL.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.proj2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    width: 30%;
+    height: 300px;
+    background-image: url(../assets/SELL.jpg);
+    /* background-size: ;
+    background-position: ; */
+    border-radius: 20px;
+}
+
+.proj3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    width: 30%;
+    height: 300px;
+    background-image: url(../assets/GRAPH.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.proj {
+    position: relative;
+}
+
+.projtitle {
+    font-size: 130%;
+    display: none;
+    position: relative; /* Ensure the text stays above the pseudo-element */
+    z-index: 2; /* Make sure the text is above the overlay */
+}
+
+.proj::before {
+    content: ''; /* Empty content for the pseudo-element */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Adjust the color and opacity here */
+    z-index: 1; /* Ensure the pseudo-element is above the background but below the text */
+    opacity: 0; /* Initially hidden */
+    transition: opacity 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.proj:hover::before {
+    opacity: 1; /* Show the overlay on hover */
+}
+
+.proj:hover  .projtitle {
+    display: block;
+}
+
+.contact {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.966);
+    color: aliceblue;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.emailcont {
+    width: 500px;
+    height: 250px;
+}
+
+.emailing {
+    width: 500px;
+}
+
+.gen-button:hover {
+    border-color: rgb(255, 255, 255);
+    background-color: rgba(0, 255, 255, 0.815);
+    color: black;
+    transition: .5s ease-in-out;
+}
+
+.spec-button:hover {
+    border-color: rgb(10, 10, 10);
+    background-color: rgba(255, 255, 255, 0.815);
+    color: black;
+    transition: .5s ease-in-out;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@media only screen and (min-width:1px) and (max-width:991px) {
+    .navbar-nav {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .main {
+        position: relative; /* Ensure that child elements like .background-clip are positioned correctly */
+        background-color: rgba(0, 0, 0, 0.87);
+        width: 100%;
+        height: auto;
+        display: block;
+        justify-content: center;
+        align-items: center;
+        padding: 50px;
+        box-sizing: border-box; /* Ensure padding does not affect the height calculation */
+    }
+
+    .facecard {
+        display: block;
+        margin: auto;
+        background-image: url(../assets/FINALSS.png);
+        background-size: cover;
+        border-radius: 100%;
+        width: 250px;
+        height: 250px;
+        border: solid 0px rgb(0, 0, 0);
+    }
+    
+    .pol {
+        font-size: 150%;
+    }
+    
+    .intro {
+        width: 100%;
+    }
+    
+    .intro p {
+        width: 100%;
+        text-align:center;
+        color: white;
+        font-size: 120%;
+        font-family: "Source Code Pro", monospace;
+        font-weight: 500;
+        font-style: normal;
+    }
+    
+    .background-clip {
+        width: fit-content;
+        z-index: -1;
+    }
+    
+    .spec-button {
+        /* display: block;
+        margin: auto;
+        width: 50%; */
+        border: 1px solid aqua;
+        background: transparent;
+        font-size: 100%;
+        color: aqua;
+        border-radius: 40px;
+        padding: 30px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        font-family: "Source Code Pro", monospace;
+        font-weight: 500;
+        font-style: normal;
+        transition: .5s ease-in-out;
+    }
+    
+    .gen-button {
+        /* display: block;
+        margin: auto;
+        width: 50%; */
+        border: 1px solid white;
+        background: transparent;
+        font-size: 100%;
+        color: aliceblue;
+        border-radius: 40px;
+        padding: 30px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        font-family: "Source Code Pro", monospace;
+        font-weight: 500;
+        font-style: normal;
+        transition: .5s ease-in-out;
+    }
+    
+    .specbut {
+        color: aqua;
+    }
+    
+    .buttons {
+        display: flex;
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+    .aboutme p {
+        font-size: smaller;
+        padding: 10px;
+        width: 80%;
+        text-align: justify;
+    
+    }
+
+    .butgroup {
+        margin-top: -40px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .projcont {
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+        width: 100%;
+        justify-content: space-around;
+        padding: 2% 5% 5% 5%;
+    }
+
+    .proj1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px;
+        width: 100%;
+        height: 300px;
+        background-image: url(../assets/BPBL.jpg);
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+    }
+    
+    .proj2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px;
+        width: 100%;
+        height: 300px;
+        background-image: url(../assets/SELL.jpg);
+        /* background-size: ;
+        background-position: ; */
+        border-radius: 20px;
+    }
+    
+    .proj3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px;
+        width: 100%;
+        height: 300px;
+        background-image: url(../assets/GRAPH.jpg);
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+    }
+
+    .emailcont {
+        width: 300px;
+        height: 250px;
+        padding: 10px;
+    }
+    
+    .emailing {
+        width: 300px;
+        padding: 10px;
+    }
+
+    footer p {
+        display: block;
+        margin: auto;
+        width: 90%;
+        font-size: smaller;
+        text-align: center;
+    }
+    
+}
+
+/* @media only screen and (min-width:490px) and (max-width:991px) {
+    .featured {
+        height: 400px;
+    }
+} */
+
+@media only screen and (min-width:992px) and (max-width:1299px) {
+    
+
+}
+
+@media only screen and (min-width:1300px) {
+    .navbar-nav {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    }
+}
